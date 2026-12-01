@@ -753,3 +753,25 @@ body, .hero-text, .split-text, .contact-info { background: var(--bg); }
 .socials a:hover, .socials.big a:hover, .site-footer .socials a:hover { background: #0F3633; color: #fff; border-color: #0F3633; }
 .socials a:hover svg { stroke: #fff; }
 .site-footer .socials a { border-color: rgba(255,255,255,.35); }
+
+/* ---------- Video nhúng YouTube ---------- */
+.video-frame { position: relative; width: 100%; border-radius: 24px; overflow: hidden; background: #1B5450; box-shadow: 0 16px 36px rgba(27,84,80,.18); }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.video-43 { aspect-ratio: 4 / 3; }
+.video-916 { aspect-ratio: 9 / 16; }
+.video-intro { background: var(--bg); padding: 72px 0 80px; border-top: 1px solid #CDE3E0; }
+.video-intro-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 56px; align-items: center; }
+.video-intro-text { display: flex; flex-direction: column; gap: 18px; }
+.video-intro-lead { font-size: 18px; line-height: 1.65; color: var(--muted); max-width: 520px; }
+.beach-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
+.beach-video { position: sticky; top: 100px; display: flex; flex-direction: column; gap: 10px; }
+.beach-video-cap { font-size: 14px; font-weight: 600; color: var(--muted); text-align: center; }
+@media (max-width: 1180px) {
+  .beach-layout { grid-template-columns: 1fr; }
+  .beach-video { position: static; max-width: 340px; margin: 8px auto 0; width: 100%; }
+}
+@media (max-width: 900px) {
+  .video-intro { padding: 48px 0 56px; }
+  .video-intro-grid { grid-template-columns: 1fr; gap: 28px; }
+  .video-intro-grid .video-frame { order: -1; }
+}
