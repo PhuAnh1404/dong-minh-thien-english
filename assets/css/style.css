@@ -775,3 +775,8 @@ body, .hero-text, .split-text, .contact-info { background: var(--bg); }
   .video-intro-grid { grid-template-columns: 1fr; gap: 28px; }
   .video-intro-grid .video-frame { order: -1; }
 }
+
+/* Thẻ thầy Quân: có ảnh như thẻ thầy Thiện, khung ảnh hẹp hơn */
+.teacher-sub .teacher-photo { flex: 0 0 210px; }
+.teacher-sub .teacher-photo img { height: 92%; transform: translateX(-50%); }
+@media (max-width: 900px) { .teacher-sub .teacher-photo { flex-basis: auto; } }
