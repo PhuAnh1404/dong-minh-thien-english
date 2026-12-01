@@ -780,3 +780,18 @@ body, .hero-text, .split-text, .contact-info { background: var(--bg); }
 .teacher-sub .teacher-photo { flex: 0 0 210px; }
 .teacher-sub .teacher-photo img { height: 92%; transform: translateX(-50%); }
 @media (max-width: 900px) { .teacher-sub .teacher-photo { flex-basis: auto; } }
+
+/* Thành tích: 4 ô số liệu canh lề trên */
+.highlights .stat:nth-child(n) { align-items: flex-start; }
+.highlights .stat .stat-label { padding-top: 4px; }
+
+/* Liên hệ: ô Đăng ký tư vấn cùng màu với ô Kiểm tra trình độ */
+.cta-card.mint { background: #F8F6F4; border: 1px solid #E6E2DC; }
+.cta-card.mint span { color: var(--muted) !important; }
+
+/* Chân trang: đổi chỗ khối logo và khối Bắt đầu ngay */
+.footer-grid { grid-template-columns: 0.9fr 1.3fr 0.9fr; }
+.footer-grid > .footer-links { order: 1; }
+.footer-grid > address { order: 2; }
+.footer-grid > div:first-child { order: 3; }
+@media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr; } }
