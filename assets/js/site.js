@@ -2,6 +2,7 @@
 (function () {
   var S = window.SITE;
   var PAGES = [
+    ['index.html', 'Trang chủ'],
     ['beach.html', 'Chương trình BEACH'],
     ['thay-thien.html', 'Thầy Thiện'],
     ['vi-sao-chon.html', 'Vì sao chọn'],
