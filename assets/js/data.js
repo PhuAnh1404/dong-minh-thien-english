@@ -81,3 +81,74 @@ window.STUDENTS = [
   { name: 'Phạm Hoàng Gia Huy', ielts: '7.0', job: 'Sinh viên cao học tại Mỹ' },
   { name: 'Phạm Minh Nhật', ielts: '7.0', job: 'Du học sinh Úc' }
 ];
+
+/* ==========================================================
+   GÓC TỰ HỌC – mỗi bài là một khối { ... }. Bài mới đặt lên đầu danh sách.
+   - id: tên ngắn không dấu, không trùng (dùng làm đường link)
+   - category: nhóm bài (Ngữ pháp, Từ vựng, Phát âm, IELTS, Giao tiếp...)
+   - date: ngày đăng (năm-tháng-ngày)
+   - summary: 1–2 câu giới thiệu hiện ở ngoài danh sách
+   - youtube: (không bắt buộc) mã video YouTube, ví dụ 'eZ7yZ8iNHxU'
+   - link: (không bắt buộc) { label: 'Tải tài liệu', url: 'https://...' }
+   - body: nội dung bài. Mỗi dòng là một đoạn.
+       Dòng bắt đầu bằng '## ' là tiêu đề nhỏ, '- ' là gạch đầu dòng,
+       '> ' là câu ví dụ. Viết **chữ** để in đậm.
+   ========================================================== */
+window.TUHOC = [
+  {
+    id: 'since-va-for',
+    category: 'Ngữ pháp',
+    date: '2026-12-03',
+    title: 'Phân biệt “since” và “for” trong thì hiện tại hoàn thành',
+    summary: 'Hai từ đều nói về thời gian nhưng đi với hai kiểu mốc khác nhau. Nhớ một quy tắc là hết nhầm.',
+    body: [
+      'Khi dùng thì hiện tại hoàn thành để nói một việc kéo dài từ quá khứ đến bây giờ, ta hay gặp **since** và **for**. Điểm khác nhau nằm ở thứ đứng sau chúng.',
+      '## For + khoảng thời gian',
+      'Dùng **for** khi nói việc đó đã kéo dài **bao lâu**.',
+      '> I have lived in Ho Chi Minh City for ten years.',
+      '> She has studied English for six months.',
+      '## Since + mốc thời gian',
+      'Dùng **since** khi nói việc đó bắt đầu **từ lúc nào**.',
+      '> I have lived in Ho Chi Minh City since 2016.',
+      '> She has studied English since last June.',
+      '## Mẹo nhớ nhanh',
+      '- Trả lời được câu hỏi “bao lâu?” → **for** (for two days, for a long time)',
+      '- Trả lời được câu hỏi “từ khi nào?” → **since** (since Monday, since I was a child)'
+    ]
+  },
+  {
+    id: 'thay-the-very-good',
+    category: 'Từ vựng',
+    date: '2026-12-03',
+    title: '5 cách nói thay cho “very good”',
+    summary: 'Nói “very good” mãi sẽ khiến câu nói nhạt. Đây là vài từ thay thế tự nhiên, dùng được cả khi nói lẫn viết.',
+    body: [
+      '“Very good” không sai, nhưng dùng lặp lại nhiều lần sẽ làm câu thiếu sắc thái. Thử thay bằng những từ dưới đây.',
+      '- **excellent**: rất tốt, xuất sắc. > The food at this restaurant is excellent.',
+      '- **impressive**: gây ấn tượng. > Your presentation was really impressive.',
+      '- **outstanding**: nổi bật hơn hẳn. > She received an award for her outstanding work.',
+      '- **brilliant**: tuyệt vời (hay dùng trong tiếng Anh–Anh). > That’s a brilliant idea!',
+      '- **superb**: hoàn hảo, chất lượng cao. > The view from the top was superb.',
+      '## Lưu ý',
+      'Những từ này đã mang nghĩa “rất” bên trong, nên không nói “very excellent” hay “very outstanding”. Nếu muốn nhấn mạnh, dùng **absolutely** hoặc **truly**: “absolutely brilliant”.'
+    ]
+  },
+  {
+    id: 'speaking-part-1-tra-loi-dai-hon',
+    category: 'IELTS',
+    date: '2026-12-03',
+    title: 'IELTS Speaking Part 1: trả lời dài hơn một câu',
+    summary: 'Trả lời “Yes, I do.” rồi dừng là bỏ phí cơ hội ghi điểm. Dùng công thức 3 bước để câu trả lời tự nhiên và đủ ý.',
+    body: [
+      'Ở Part 1, giám khảo hỏi những câu quen thuộc về bản thân. Câu trả lời quá ngắn khiến bạn không có cơ hội thể hiện từ vựng và ngữ pháp. Thử trả lời theo 3 bước:',
+      '- **Trả lời thẳng** câu hỏi.',
+      '- **Giải thích lý do** vì sao.',
+      '- **Thêm một ví dụ** hoặc chi tiết nhỏ.',
+      '## Ví dụ',
+      'Câu hỏi: Do you like reading?',
+      '> Yes, I do, especially novels. Reading helps me relax after a long day at school. For example, I’m reading a mystery novel right now and I usually finish a chapter before bed.',
+      '## Đừng quá dài',
+      'Part 1 chỉ cần khoảng 2–3 câu cho mỗi câu hỏi. Nói quá dài như Part 2 sẽ làm mất thời gian và nghe thiếu tự nhiên.'
+    ]
+  }
+];
