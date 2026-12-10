@@ -850,3 +850,14 @@ li > .tuhoc-ex { margin-top: 6px; }
 }
 .brand { flex: 0 0 auto; } .brand img { width: auto; max-width: none; }
 @media (max-width: 1320px) and (min-width: 1181px) { .brand img { height: 21px; } .main-nav a { padding: 10px 8px; } .main-nav .nav-cta { padding: 0 12px; margin-left: 4px; } .container.header-row { width: calc(100% - 40px); } }
+
+/* Video giới thiệu: hiện thumbnail của kênh, bấm mới phát */
+.video-169 { aspect-ratio: 16 / 9; }
+.yt-facade { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; display: block; }
+.yt-facade img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
+.yt-facade:hover img { transform: scale(1.02); }
+.yt-play { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; background: rgba(27,84,80,.92); box-shadow: 0 10px 28px rgba(0,0,0,.25); transition: transform .2s, background .2s; }
+.yt-play::after { content: ""; position: absolute; left: 34px; top: 26px; border-left: 26px solid #fff; border-top: 16px solid transparent; border-bottom: 16px solid transparent; }
+.yt-facade:hover .yt-play, .yt-facade:focus-visible .yt-play { transform: scale(1.08); background: #1B5450; }
+.yt-facade:focus-visible { outline: 3px solid #1B5450; outline-offset: 3px; }
+@media (max-width: 600px) { .yt-play { width: 64px; height: 64px; margin: -32px 0 0 -32px; } .yt-play::after { left: 26px; top: 19px; border-left-width: 20px; border-top-width: 13px; border-bottom-width: 13px; } }

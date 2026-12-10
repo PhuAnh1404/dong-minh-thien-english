@@ -163,3 +163,16 @@
     }).join('');
   }
 })();
+
+/* Video có thumbnail riêng: bấm vào mới tải YouTube và phát */
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('.yt-facade');
+  if (!b) return;
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?rel=0&autoplay=1';
+  f.title = b.dataset.title || 'Video';
+  f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  f.allowFullscreen = true;
+  b.replaceWith(f);
+});
