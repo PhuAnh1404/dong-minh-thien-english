@@ -861,3 +861,23 @@ li > .tuhoc-ex { margin-top: 6px; }
 .yt-facade:hover .yt-play, .yt-facade:focus-visible .yt-play { transform: scale(1.08); background: #1B5450; }
 .yt-facade:focus-visible { outline: 3px solid #1B5450; outline-offset: 3px; }
 @media (max-width: 600px) { .yt-play { width: 64px; height: 64px; margin: -32px 0 0 -32px; } .yt-play::after { left: 26px; top: 19px; border-left-width: 20px; border-top-width: 13px; border-bottom-width: 13px; } }
+
+/* ---------- Trang Giáo viên: phần thầy Quân ---------- */
+.teacher-screen { border-top: 1px solid #CDE3E0; }
+.teacher-name { font-weight: 800; font-size: clamp(38px, 4.2vw, 54px); letter-spacing: .02em; word-spacing: .06em; line-height: 1.18; }
+#thay-thien, #thay-quan { scroll-margin-top: 79px; }
+html { scroll-behavior: smooth; }
+
+/* ---------- Trang Bài báo học thuật ---------- */
+.paper-list { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+.paper { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 24px; padding: 28px; background: #F8F6F4; border: 1px solid #E6E2DC; border-radius: var(--radius); box-shadow: 0 8px 22px rgba(27,84,80,.08); }
+.paper-year { font-family: var(--head); font-weight: 800; font-size: 26px; color: #1B5450; }
+.paper-body { display: flex; flex-direction: column; gap: 8px; }
+.paper-venue { margin: 0; font-size: 14px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.paper h2 { font-size: 22px; font-weight: 800; color: #1B5450; line-height: 1.35; }
+.paper-authors { margin: 0; font-style: italic; color: var(--ink); }
+.paper-summary { margin: 0; color: var(--muted); line-height: 1.65; }
+.paper-link { align-self: flex-start; font-weight: 700; margin-top: 4px; }
+.paper-empty { display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; padding: 56px 24px; background: #F8F6F4; border: 1px dashed #BFD8D4; border-radius: var(--radius); color: var(--muted); }
+.paper-empty strong { font-family: var(--head); font-size: 20px; color: #1B5450; }
+@media (max-width: 600px) { .paper { grid-template-columns: 1fr; gap: 6px; padding: 22px 20px; } }

@@ -152,3 +152,18 @@ window.TUHOC = [
     ]
   }
 ];
+
+/* ==========================================================
+   BÀI BÁO HỌC THUẬT – mỗi bài là một khối { ... }, bài mới đặt lên đầu.
+   Ví dụ (bỏ dấu // ở đầu các dòng và điền thông tin thật):
+   // {
+   //   title: 'Tên bài báo',
+   //   authors: 'Đổng Minh Thiện, ...',
+   //   venue: 'Tên tạp chí / hội thảo',
+   //   year: '2026',
+   //   summary: 'Tóm tắt ngắn 2–3 câu về nội dung bài báo.',
+   //   link: 'https://... (link đọc bài, PDF hoặc DOI)'
+   // },
+   ========================================================== */
+window.BAIBAO = [
+];

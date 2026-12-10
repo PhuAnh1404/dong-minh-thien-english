@@ -4,9 +4,9 @@
   var PAGES = [
     ['index.html', 'Trang chủ'],
     ['beach.html', 'Chương trình BEACH'],
-    ['thay-thien.html', 'Thầy Thiện'],
+    ['thay-thien.html', 'Giáo viên'],
     ['vi-sao-chon.html', 'Vì sao chọn'],
-    ['giang-vien.html', 'Giáo viên'],
+    ['bai-bao.html', 'Học thuật'],
     ['thanh-tich.html', 'Thành tích'],
     ['tu-hoc.html', 'Tự học'],
     ['lien-he.html', 'Liên hệ']
@@ -66,7 +66,7 @@
       '<div class="footer-links"><strong>Bắt đầu ngay</strong>' +
       '<a href="' + S.formTest + '" target="_blank">Kiểm tra trình độ miễn phí →</a>' +
       '<a href="' + S.formTuVan + '" target="_blank">Đăng ký tư vấn →</a>' +
-      '<a href="beach.html">Chương trình BEACH</a><a href="tu-hoc.html">Góc tự học</a></div>' +
+      '<a href="beach.html">Chương trình BEACH</a><a href="tu-hoc.html">Góc tự học</a><a href="bai-bao.html">Bài báo học thuật</a></div>' +
       '</div><div class="container copyright">© ' + new Date().getFullYear() + ' ' + S.name + '</div></footer>';
   }
 
