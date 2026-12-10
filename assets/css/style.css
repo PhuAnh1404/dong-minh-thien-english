@@ -863,7 +863,7 @@ li > .tuhoc-ex { margin-top: 6px; }
 @media (max-width: 600px) { .yt-play { width: 64px; height: 64px; margin: -32px 0 0 -32px; } .yt-play::after { left: 26px; top: 19px; border-left-width: 20px; border-top-width: 13px; border-bottom-width: 13px; } }
 
 /* ---------- Trang Giáo viên: phần thầy Quân ---------- */
-.teacher-screen { border-top: 1px solid #CDE3E0; }
+.teacher-screen { border-top: 0; }
 .teacher-name { font-weight: 800; font-size: clamp(38px, 4.2vw, 54px); letter-spacing: .02em; word-spacing: .06em; line-height: 1.18; }
 #thay-thien, #thay-quan { scroll-margin-top: 79px; }
 html { scroll-behavior: smooth; }

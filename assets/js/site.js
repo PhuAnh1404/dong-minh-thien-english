@@ -176,3 +176,23 @@ document.addEventListener('click', function (e) {
   f.allowFullscreen = true;
   b.replaceWith(f);
 });
+
+/* Trang Giáo viên (máy tính): lăn chuột ở cuối phần thầy Thiện là nhảy trọn sang phần thầy Quân, và ngược lại */
+(function () {
+  var quan = document.getElementById('thay-quan');
+  if (!quan) return;
+  var HEADER = 79, busy = false;
+  function go(e, top) {
+    e.preventDefault(); busy = true;
+    window.scrollTo({ top: top, behavior: 'smooth' });
+    setTimeout(function () { busy = false; }, 900);
+  }
+  window.addEventListener('wheel', function (e) {
+    if (window.innerWidth < 1181 || e.ctrlKey) return;
+    if (busy) { e.preventDefault(); return; }
+    var y = window.scrollY, qt = quan.getBoundingClientRect().top + y - HEADER;
+    var upTarget = Math.max(0, qt - (window.innerHeight - HEADER));
+    if (e.deltaY > 0 && y < qt - 2 && y >= upTarget - 2) go(e, qt);
+    else if (e.deltaY < 0 && y > upTarget + 2 && y <= qt + 2) go(e, upTarget);
+  }, { passive: false });
+})();
