@@ -1,0 +1,103 @@
+# Cấu hình Pages CMS (app.pagescms.org) – các form để đăng bài lên web Đổng Minh Thiện English
+media:
+  input: assets/img/uploads
+  output: assets/img/uploads
+  rename: safe
+  extensions: [jpg, jpeg, png, webp, gif]
+  maxsize: 3MB
+
+content:
+  - name: tu-hoc
+    label: Góc tự học
+    type: file
+    path: content/tu-hoc.json
+    list: true
+    fields:
+      - name: title
+        label: Tiêu đề bài
+        type: string
+        required: true
+      - name: category
+        label: Chủ đề
+        type: select
+        required: true
+        options:
+          values: [Ngữ pháp, Từ vựng, Phát âm, IELTS, Giao tiếp, Nghe - Nói, Đọc - Viết, Khác]
+      - name: date
+        label: Ngày đăng
+        type: date
+        description: Bài mới nhất tự hiện lên đầu.
+        options:
+          format: yyyy-MM-dd
+      - name: summary
+        label: Giới thiệu ngắn
+        type: text
+        description: 1–2 câu, hiện ở ô bài viết ngoài danh sách.
+      - name: image
+        label: Ảnh bìa (không bắt buộc)
+        type: image
+      - name: youtube
+        label: Link video YouTube (không bắt buộc)
+        type: string
+        description: Dán nguyên link YouTube, ví dụ https://www.youtube.com/watch?v=… hoặc link Shorts.
+      - name: body
+        label: Nội dung bài
+        type: rich-text
+        description: Dùng Tiêu đề (H2) cho các mục nhỏ, Trích dẫn (Quote) cho câu ví dụ.
+        options:
+          format: html
+      - name: link_label
+        label: Tên nút tài liệu (không bắt buộc)
+        type: string
+        description: Ví dụ "Tải tài liệu PDF".
+      - name: link_url
+        label: Link tài liệu (không bắt buộc)
+        type: string
+
+  - name: bai-bao
+    label: Bài báo học thuật
+    type: file
+    path: content/bai-bao.json
+    list: true
+    fields:
+      - name: title
+        label: Tên bài báo
+        type: string
+        required: true
+      - name: authors
+        label: Tác giả
+        type: string
+      - name: venue
+        label: Tạp chí / Hội thảo
+        type: string
+      - name: year
+        label: Năm
+        type: string
+        description: Ví dụ 2026. Bài mới nhất tự hiện lên đầu.
+      - name: summary
+        label: Tóm tắt ngắn
+        type: text
+      - name: link
+        label: Link đọc bài (PDF, DOI…)
+        type: string
+
+  - name: hoc-vien
+    label: Thành tích học viên
+    type: file
+    path: content/hoc-vien.json
+    list: true
+    fields:
+      - name: name
+        label: Họ tên học viên
+        type: string
+        required: true
+      - name: ielts
+        label: Điểm IELTS
+        type: select
+        required: true
+        description: Web tự xếp điểm từ cao xuống thấp.
+        options:
+          values: ["9.0", "8.5", "8.0", "7.5", "7.0", "6.5", "6.0", "5.5", "5.0"]
+      - name: job
+        label: Hiện tại (nghề nghiệp / trường)
+        type: string
