@@ -158,7 +158,9 @@
     st.innerHTML = list.map(function (s) {
       var w = String(s.name).trim().split(/\s+/), ini = (w.length > 1 ? w[w.length - 2][0] : '') + w[w.length - 1][0];
       var sc = parseFloat(s.ielts) || 0, lv = sc >= 8 ? 's80' : (sc >= 7.5 ? 's75' : 's70');
-      return '<li class="student ' + lv + '"><div class="student-top"><span class="avatar" aria-hidden="true">' + esc(ini.toUpperCase()) + '</span>' +
+      var ph = String(s.photo || '').trim().replace(/^\/(?=assets\/)/, ''); if (!/^(https?:\/\/|\/?[\w.\/-]+$)/i.test(ph) || /^\/\//.test(ph)) ph = '';
+      return '<li class="student ' + lv + (ph ? ' has-photo' : '') + '"><div class="student-top">' +
+        (ph ? '<img class="avatar avatar-photo" src="' + esc(ph) + '" alt="Ảnh ' + esc(s.name) + '" loading="lazy">' : '<span class="avatar" aria-hidden="true">' + esc(ini.toUpperCase()) + '</span>') +
         '<span class="score"><small>IELTS</small>' + esc(s.ielts || '') + '</span></div>' +
         '<h3>' + esc(s.name) + '</h3><p>' + esc(s.job || '') + '</p></li>';
     }).join('');

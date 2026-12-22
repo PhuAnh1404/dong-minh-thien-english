@@ -894,3 +894,6 @@ html { scroll-behavior: smooth; }
 .tuhoc-body th, .tuhoc-body td { border: 1px solid #D5E6E3; padding: 8px 10px; text-align: left; }
 .tuhoc-cover { width: calc(100% + 52px); margin: -26px -26px 4px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; }
 .tuhoc-hero { width: 100%; border-radius: var(--radius); aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* Thành tích học viên: ảnh học viên (tải lên qua Pages CMS) */
+.student .avatar-photo { width: 64px; height: 64px; padding: 0; object-fit: cover; border-radius: 50%; border: 3px solid #F8F6F4; box-shadow: 0 4px 12px rgba(27,84,80,.15); background: var(--card-2); }

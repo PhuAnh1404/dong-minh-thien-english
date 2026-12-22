@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', function () {
     return /^[\w-]{11}$/.test(v) ? v : '';
   }
   function safeUrl(u) {
-    u = String(u || '').trim();
+    u = String(u || '').trim().replace(/^\/(?=assets\/)/, '');
     return /^(https?:|mailto:|tel:|#)/i.test(u) || (/^[\w./-]+$/.test(u) && !/^\/\//.test(u)) ? u : '';
   }
   /* Chỉ giữ lại các thẻ định dạng bài viết, bỏ mọi thứ khác (script, style, sự kiện…) */
